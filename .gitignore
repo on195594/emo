@@ -1,0 +1,14 @@
+node_modules/
+/public/
+dist/
+/attachments/
+/storage/
+/data/
+/database/
+users.json
+.users.json
+.env
+.env.*
+!.env.example
+.playwright-mcp/
+/.pi/

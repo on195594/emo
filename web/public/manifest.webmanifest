@@ -1,0 +1,14 @@
+{
+  "name": "emo",
+  "short_name": "emo",
+  "description": "Self-hosted notes",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#f5f1e8",
+  "icons": [
+    { "src": "/favicon.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/favicon.svg?v=2", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
